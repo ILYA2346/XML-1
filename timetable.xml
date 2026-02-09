@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE timeTable SYSTEM "timetable.dtd">
+<timeTable>
+    <complexes>
+        <complex code="1">
+            <name>Главный корпус</name>
+            <address>Ленина 27</address>
+        </complex>
+        <complex  code="2">
+            <name>Спортивный корпус</name>
+            <address>Баумана 38</address>
+        </complex>
+    </complexes>
+    <lessons>
+        <lesson no="301" complex="1">
+            <date>2026-02-09</date>
+            <time>9:30</time>
+        </lesson>
+        <lesson no="101" complex="2">
+            <date>2026-02-09</date>
+            <time>11:10</time>
+        </lesson>
+        <lesson no="102" complex="1">
+            <date>2026-02-09</date>
+            <time>12:50</time>
+        </lesson>
+    </lessons>
+</timeTable>
